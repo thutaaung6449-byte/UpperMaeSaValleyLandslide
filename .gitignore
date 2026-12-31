@@ -1,0 +1,85 @@
+# -----------------------------
+# Jupyter Notebook
+# -----------------------------
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# -----------------------------
+# Python cache & virtual environments
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+conda-meta/
+
+# -----------------------------
+# Environment variables & secrets
+# -----------------------------
+.env
+*.pem
+*.key
+
+# -----------------------------
+# Geospatial & remote sensing data
+# -----------------------------
+*.tif
+*.tiff
+*.geotiff
+*.img
+*.bil
+*.bip
+*.bsq
+*.asc
+*.las
+*.laz
+*.ply
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
+*.gpkg
+*.geojson
+*.kml
+*.kmz
+*.hdf
+*.h5
+*.nc
+
+# -----------------------------
+# Datasets, model weights & outputs
+# -----------------------------
+data/
+outputs/
+Generated_data_RF/
+Generated_data_AHP/
+Generated_data_IV_CNN/
+*.csv
+*.png
+*.xlsx
+*.zip
+*.tar.gz
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+
+# -----------------------------
+# OS & editor files
+# -----------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+Generated_data_AHP/
+Generated_data_IV_CNN/
