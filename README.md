@@ -1,10 +1,27 @@
-# Landslide Susceptibility Mapping Models
+# Landslide Susceptibility Mapping
 
-This repository contains Jupyter Notebook implementations for landslide susceptibility mapping in the Upper Mae Sa Valley, Chiang Mai, Thailand, integrating 1-m drone-derived LiDAR terrain metrics and field-sampled soil geotechnical properties across four modeling approaches: **AHP**, **FR**, **IV-CNN**, and **Random Forest**.
+## Setup
+    pip install -r requirements.txt
 
-| Notebook | Model | Description |
-| :--- | :--- | :--- |
-| `AHP_model.ipynb` | Analytic Hierarchy Process (AHP) | Knowledge-driven multi-criteria weighting and susceptibility mapping. |
-| `FR_model.ipynb` | Frequency Ratio (FR) | Bivariate statistical analysis of landslide conditioning factors. |
-| `IV_CNN_Model.ipynb` | Information Value – CNN (IV-CNN) | Deep learning hybrid model combining Information Value with a Convolutional Neural Network, including SHAP interpretability analysis. |
-| `Random_Forest_Model.ipynb` | Random Forest (RF) | Machine learning ensemble model with monotonic constraints, cross-validation, and susceptibility map generation. |
+Keep the notebooks in the repository root and run them from there.
+
+## Notebooks
+| Order | Notebook | Purpose | Output folder |
+|---|---|---|---|
+| 1 | LiDAR_DEM_Generation | 1 m DEM from ground points | results/dem |
+| 2 | Interpolation_KED-LSSVR | Soil property maps | results/interpolation |
+| 3 | Land-use_classification | Land-use map | results/land_use |
+| 4 | FR_model | Frequency Ratio map | results/FR |
+| 4 | AHP_model | AHP map | results/AHP |
+| 4 | Random_Forest_Model | Random Forest map | results/RF |
+| 4 | IV_CNN_Model | IV-CNN map | results/IV_CNN |
+| 5 | Getis_Ord_Test | Hotspot comparison of the four maps | results/getis_ord |
+
+Outputs of steps 1-3 are not passed on automatically: prepare the conditioning factors from them and place the rasters in data/factors.
+
+## Data
+- data/raw: LAS file, soil, land-use and landslide shapefiles, sample point CSVs, GLCM_Stack.vrt with its source rasters
+- data/factors: conditioning factor GeoTIFFs, all on the same grid
+- data/tables: Factor_rank.csv, Class_rank.csv, AHP_Master.csv, Landslide_FR_Master.csv
+
+Shapefiles need their .shx, .dbf and .prj files.

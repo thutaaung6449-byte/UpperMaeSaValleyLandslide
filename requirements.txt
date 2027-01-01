@@ -1,0 +1,17 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+rasterio
+geopandas
+shapely
+pyproj
+laspy[lazrs]
+jenkspy
+scikit-learn
+pykrige
+torch
+shap
+joblib
+jupyter
