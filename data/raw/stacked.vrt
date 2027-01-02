@@ -1,0 +1,156 @@
+<VRTDataset rasterXSize="24891" rasterYSize="26310">
+  <SRS dataAxisToSRSAxisMapping="1,2">PROJCS["WGS 84 / UTM zone 47N",GEOGCS["WGS 84",DATUM["WGS_1984",SPHEROID["WGS 84",6378137,298.257223563,AUTHORITY["EPSG","7030"]],AUTHORITY["EPSG","6326"]],PRIMEM["Greenwich",0,AUTHORITY["EPSG","8901"]],UNIT["degree",0.0174532925199433,AUTHORITY["EPSG","9122"]],AUTHORITY["EPSG","4326"]],PROJECTION["Transverse_Mercator"],PARAMETER["latitude_of_origin",0],PARAMETER["central_meridian",99],PARAMETER["scale_factor",0.9996],PARAMETER["false_easting",500000],PARAMETER["false_northing",0],UNIT["metre",1,AUTHORITY["EPSG","9001"]],AXIS["Easting",EAST],AXIS["Northing",NORTH],AUTHORITY["EPSG","32647"]]</SRS>
+  <GeoTransform>  4.8237409587410046e+05,  1.8960000000000041e-01,  0.0000000000000000e+00,  2.0886461950256836e+06,  0.0000000000000000e+00, -1.8960360319270270e-01</GeoTransform>
+  <VRTRasterBand dataType="Byte" band="1">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MAXIMUM">255</MDI>
+      <MDI key="STATISTICS_MEAN">105.52427074642</MDI>
+      <MDI key="STATISTICS_MINIMUM">1</MDI>
+      <MDI key="STATISTICS_STDDEV">53.076105956434</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">46.55</MDI>
+    </Metadata>
+    <NoDataValue>0</NoDataValue>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="0">C:\Users\FORRU-CMU\Downloads\Landslide\resized_result.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="24891" RasterYSize="26310" DataType="Byte" BlockXSize="256" BlockYSize="256" />
+      <SrcRect xOff="0" yOff="0" xSize="24891" ySize="26310" />
+      <DstRect xOff="0" yOff="0" xSize="24891" ySize="26310" />
+      <NODATA>0</NODATA>
+    </ComplexSource>
+  </VRTRasterBand>
+  <VRTRasterBand dataType="Byte" band="2">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MAXIMUM">255</MDI>
+      <MDI key="STATISTICS_MEAN">138.17552814127</MDI>
+      <MDI key="STATISTICS_MINIMUM">1</MDI>
+      <MDI key="STATISTICS_STDDEV">52.717858038984</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">46.55</MDI>
+    </Metadata>
+    <NoDataValue>0</NoDataValue>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="0">C:\Users\FORRU-CMU\Downloads\Landslide\resized_result.tif</SourceFilename>
+      <SourceBand>2</SourceBand>
+      <SourceProperties RasterXSize="24891" RasterYSize="26310" DataType="Byte" BlockXSize="256" BlockYSize="256" />
+      <SrcRect xOff="0" yOff="0" xSize="24891" ySize="26310" />
+      <DstRect xOff="0" yOff="0" xSize="24891" ySize="26310" />
+      <NODATA>0</NODATA>
+    </ComplexSource>
+  </VRTRasterBand>
+  <VRTRasterBand dataType="Byte" band="3">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MAXIMUM">255</MDI>
+      <MDI key="STATISTICS_MEAN">100.85994718097</MDI>
+      <MDI key="STATISTICS_MINIMUM">1</MDI>
+      <MDI key="STATISTICS_STDDEV">37.25804832423</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">46.55</MDI>
+    </Metadata>
+    <NoDataValue>0</NoDataValue>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="0">C:\Users\FORRU-CMU\Downloads\Landslide\resized_result.tif</SourceFilename>
+      <SourceBand>3</SourceBand>
+      <SourceProperties RasterXSize="24891" RasterYSize="26310" DataType="Byte" BlockXSize="256" BlockYSize="256" />
+      <SrcRect xOff="0" yOff="0" xSize="24891" ySize="26310" />
+      <DstRect xOff="0" yOff="0" xSize="24891" ySize="26310" />
+      <NODATA>0</NODATA>
+    </ComplexSource>
+  </VRTRasterBand>
+  <VRTRasterBand dataType="Byte" band="4">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MAXIMUM">255</MDI>
+      <MDI key="STATISTICS_MEAN">254.87790355917</MDI>
+      <MDI key="STATISTICS_MINIMUM">4</MDI>
+      <MDI key="STATISTICS_STDDEV">4.4152170492903</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">46.55</MDI>
+    </Metadata>
+    <NoDataValue>0</NoDataValue>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="0">C:\Users\FORRU-CMU\Downloads\Landslide\resized_result.tif</SourceFilename>
+      <SourceBand>4</SourceBand>
+      <SourceProperties RasterXSize="24891" RasterYSize="26310" DataType="Byte" BlockXSize="256" BlockYSize="256" />
+      <SrcRect xOff="0" yOff="0" xSize="24891" ySize="26310" />
+      <DstRect xOff="0" yOff="0" xSize="24891" ySize="26310" />
+      <NODATA>0</NODATA>
+    </ComplexSource>
+  </VRTRasterBand>
+  <VRTRasterBand dataType="Float32" band="5">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MAXIMUM">94.684913635254</MDI>
+      <MDI key="STATISTICS_MEAN">5.4475871571536</MDI>
+      <MDI key="STATISTICS_MINIMUM">0</MDI>
+      <MDI key="STATISTICS_STDDEV">13.228594707488</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">47.37</MDI>
+    </Metadata>
+    <NoDataValue>-3.399999952144364e+38</NoDataValue>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">GLCMGLCM_1.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="24891" RasterYSize="26310" DataType="Float32" BlockXSize="24891" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="24891" ySize="26310" />
+      <DstRect xOff="0" yOff="0" xSize="24891" ySize="26310" />
+      <NODATA>-3.399999952144364e+38</NODATA>
+    </ComplexSource>
+  </VRTRasterBand>
+  <VRTRasterBand dataType="Float32" band="6">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MAXIMUM">6.3782119750977</MDI>
+      <MDI key="STATISTICS_MEAN">0.43708132798035</MDI>
+      <MDI key="STATISTICS_MINIMUM">0</MDI>
+      <MDI key="STATISTICS_STDDEV">0.90891477483722</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">47.37</MDI>
+    </Metadata>
+    <NoDataValue>-3.399999952144364e+38</NoDataValue>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">GLCMGLCM_2.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="24891" RasterYSize="26310" DataType="Float32" BlockXSize="24891" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="24891" ySize="26310" />
+      <DstRect xOff="0" yOff="0" xSize="24891" ySize="26310" />
+      <NODATA>-3.399999952144364e+38</NODATA>
+    </ComplexSource>
+  </VRTRasterBand>
+  <VRTRasterBand dataType="Float32" band="7">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MAXIMUM">2.1069214344025</MDI>
+      <MDI key="STATISTICS_MEAN">0.48444537793891</MDI>
+      <MDI key="STATISTICS_MINIMUM">0</MDI>
+      <MDI key="STATISTICS_STDDEV">0.50911585195984</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">47.37</MDI>
+    </Metadata>
+    <NoDataValue>-3.399999952144364e+38</NoDataValue>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">GLCMGLCM_5.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="24891" RasterYSize="26310" DataType="Float32" BlockXSize="24891" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="24891" ySize="26310" />
+      <DstRect xOff="0" yOff="0" xSize="24891" ySize="26310" />
+      <NODATA>-3.399999952144364e+38</NODATA>
+    </ComplexSource>
+  </VRTRasterBand>
+  <VRTRasterBand dataType="Float32" band="8">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MAXIMUM">14.997248649597</MDI>
+      <MDI key="STATISTICS_MEAN">13.400320789474</MDI>
+      <MDI key="STATISTICS_MINIMUM">0</MDI>
+      <MDI key="STATISTICS_STDDEV">2.3863818102023</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">47.37</MDI>
+    </Metadata>
+    <NoDataValue>-3.399999952144364e+38</NoDataValue>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">GLCMGLCM_6.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="24891" RasterYSize="26310" DataType="Float32" BlockXSize="24891" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="24891" ySize="26310" />
+      <DstRect xOff="0" yOff="0" xSize="24891" ySize="26310" />
+      <NODATA>-3.399999952144364e+38</NODATA>
+    </ComplexSource>
+  </VRTRasterBand>
+</VRTDataset>
