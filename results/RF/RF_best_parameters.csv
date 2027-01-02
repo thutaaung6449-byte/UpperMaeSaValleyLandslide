@@ -1,0 +1,2 @@
+CV_ROC_AUC,n_estimators,max_depth,min_samples_leaf,class_weight
+0.8225644551935632,100,5,40,balanced

@@ -1,0 +1,11 @@
+,Slope_Research Area,Topographic Wetness Index(TWI)_Research Area,Geology_Research Area,Sand_Research Area,Internal Contact Angle_Research Area,Cohesion_Research Area,Plastic Index_Research Area,LULC_SVM_Research Area,1m_LiDAR_Research Area,Slope Aspect_Research Area
+Slope_Research Area,1.0000,3.0000,5.0000,7.0000,9.0000,9.0000,9.0000,9.0000,9.0000,9.0000
+Topographic Wetness Index(TWI)_Research Area,0.3333,1.0000,3.0000,5.0000,7.0000,9.0000,9.0000,9.0000,9.0000,9.0000
+Geology_Research Area,0.2000,0.3333,1.0000,3.0000,5.0000,7.0000,9.0000,9.0000,9.0000,9.0000
+Sand_Research Area,0.1429,0.2000,0.3333,1.0000,3.0000,5.0000,7.0000,9.0000,9.0000,9.0000
+Internal Contact Angle_Research Area,0.1111,0.1429,0.2000,0.3333,1.0000,3.0000,5.0000,7.0000,9.0000,9.0000
+Cohesion_Research Area,0.1111,0.1111,0.1429,0.2000,0.3333,1.0000,3.0000,5.0000,7.0000,9.0000
+Plastic Index_Research Area,0.1111,0.1111,0.1111,0.1429,0.2000,0.3333,1.0000,3.0000,5.0000,7.0000
+LULC_SVM_Research Area,0.1111,0.1111,0.1111,0.1111,0.1429,0.2000,0.3333,1.0000,3.0000,5.0000
+1m_LiDAR_Research Area,0.1111,0.1111,0.1111,0.1111,0.1111,0.1429,0.2000,0.3333,1.0000,3.0000
+Slope Aspect_Research Area,0.1111,0.1111,0.1111,0.1111,0.1111,0.1111,0.1429,0.2000,0.3333,1.0000

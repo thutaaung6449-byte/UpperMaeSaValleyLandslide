@@ -1,0 +1,11 @@
+Factor,Weight (Decimal),Weight (Percentage)
+Slope_Research Area,0.3164744926062232,31.65%
+Topographic Wetness Index(TWI)_Research Area,0.21054884698973408,21.05%
+Geology_Research Area,0.14712364159771968,14.71%
+Sand_Research Area,0.10573989355157391,10.57%
+Internal Contact Angle_Research Area,0.0761978678328579,7.62%
+Cohesion_Research Area,0.0542720650659374,5.43%
+Plastic Index_Research Area,0.036686929392773224,3.67%
+LULC_SVM_Research Area,0.02444486498269235,2.44%
+1m_LiDAR_Research Area,0.0164656974823119,1.65%
+Slope Aspect_Research Area,0.012045700498176388,1.20%

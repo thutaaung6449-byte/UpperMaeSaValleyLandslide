@@ -57,10 +57,6 @@ conda-meta/
 # Datasets, model weights & outputs
 # -----------------------------
 outputs/
-Generated_data_RF/
-Generated_data_AHP/
-Generated_data_IV_CNN/
-*.csv
 *.png
 *.xlsx
 *.zip

@@ -1,0 +1,11 @@
+﻿factor,rank
+Slope_Research Area,1
+Topographic Wetness Index(TWI)_Research Area,2
+Geology_Research Area,3
+Sand_Research Area,4
+Internal Contact Angle_Research Area,5
+Cohesion_Research Area,6
+Plastic Index_Research Area,7
+LULC_SVM_Research Area,8
+1m_LiDAR_Research Area,9
+Slope Aspect_Research Area,10
